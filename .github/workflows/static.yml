@@ -1,0 +1,176 @@
+<body>
+  <header>
+    <h1>GOOGLE </h1>
+    <nav>
+      <a href="#myhome">Home</a>
+      <a href="#myblog">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>This is the home section.</p>
+    </section>
+
+    <section id="blog">
+      <h2>Latest Articles</h2>
+
+      <article>
+        <h3>Article 1</h3>
+        <p>First article content...</p>
+      </article>
+
+      <article>
+        <h3>Article 2</h3>
+        <p>Second article content...</p>
+      </article>
+    </section>
+  </main>
+</body>
+
+
+<form action="/submit" method="post">
+  <label for="name">Name:</label>
+  <input id="name" name="name" type="text" required>
+
+  <label for="email">Email:</label>
+  <input id="email" name="email" type="email" required>
+
+  <label>
+    <input type="checkbox" name="subscribe" checked>
+    Subscribe to newsletter
+  </label>
+
+  <button type="submit">Send</button>
+</form>
+
+<style>
+  /* type selector */
+  p { color: green; }
+
+  /* class selector */
+  .btn {
+    background: blue;
+    color: white;
+  }
+
+  /* id selector */
+  #main-title {
+    font-size: 32px;
+  }
+
+  /* descendant selector */
+  nav a {
+    margin-right: 10px;
+  }
+</style>
+
+<h1 id="main-title">Hello</h1>
+<p>Paragraph 1</p>
+<p>Paragraph 2</p>
+<button class="btn">Click me</button>
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Contact</a>
+</nav>
+
+<style>
+  .box {
+    width: 200px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+    background: lightyellow;
+  }
+</style>
+
+<div class="box">I am a box.</div>
+
+
+<style>
+  .flex-container {
+    display: flex;
+    justify-content: space-between; /* space between items */
+    align-items: center;            /* vertically center */
+    background: #333;
+    padding: 10px;
+  }
+  .flex-container a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+</style>
+
+<div class="flex-container">
+  <div>Logo</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</div>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr; /* three columns */
+    gap: 10px;
+  }
+  .grid > div {
+    background: lightblue;
+    padding: 10px;
+  }
+</style>
+
+<div class="grid">
+  <div>Left</div>
+  <div>Center</div>
+  <div>Right</div>
+</div>
+
+<style>
+  .container {
+    display: flex;
+  }
+
+  .sidebar {
+    width: 200px;
+    background: lightgray;
+  }
+
+  .content {
+    flex: 1;
+    background: white;
+  }
+
+  /* Small screens: stack vertically */
+  @media (max-width: 600px) {
+    .container {
+      flex-direction: column;
+    }
+    .sidebar {
+      width: 100%;
+    }
+  }
+</style>
+
+<div class="container">
+  <div class="sidebar">Sidebar</div>
+  <div class="content">Main content</div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice</title>
+  <style>
+    /* put your CSS here */
+  </style>
+</head>
+<body>
+  <!-- put your HTML here -->
+</body>
+</html>
